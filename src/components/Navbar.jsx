@@ -1,7 +1,7 @@
 import { useState, useRef, useEffect } from "react";
 import { ChevronDown } from "lucide-react";
 import "./Navbar.css";
-import { navbarHomePageData } from "../data/navbar-homepage";
+import { navbarHomePageData } from "../data/landing-page";
 
 export default function Navbar() {
   const navbarData = navbarHomePageData;

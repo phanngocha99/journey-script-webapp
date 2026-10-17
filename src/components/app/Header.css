@@ -1,12 +1,21 @@
 .header {
     height: 80px;
+    /* width header = width (img + btn-header + navbar) */
     width: 100%;
     display: flex;
     align-items: center;
     background-color: #6a3418;
+    justify-content: space-between;
 
     img {
-        margin: 20px;
-        width: 250px;
+        padding: 20px;
+        /* width header = width (img + btn-header + navbar) */
+        width: 20%;
+    }
+
+    .btn-header {
+        /* width header = width (img + btn-header + navbar) */
+        width: 10%;
+        text-align: center;
     }
 }

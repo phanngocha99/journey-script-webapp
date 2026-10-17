@@ -7,10 +7,10 @@ import IconExplore from "../../assets/icon/JournalScript-Explore.lottie";
 
 export default function StickyNote() {
   return (
-    <div class="sticky-note">
-      <div class="note-pin"></div>
-      <h3 class="note-title">JOURNEY SCRIPT</h3>
-      <div class="note-content">
+    <div className="sticky-note">
+      <div className="note-pin"></div>
+      <h3 className="note-title">JOURNEY SCRIPT</h3>
+      <div className="note-content">
         <DotLottieReact
           className="icon-prepare"
           src={IconPrepare}
@@ -31,10 +31,10 @@ export default function StickyNote() {
           autoplay
         />
         <svg width="400" height="400" viewBox="0 0 400 400">
-          <path d="M 280 95 Q 330 95, 330 145" class="flow-line" />
-          <path d="M 330 305 Q 330 355, 280 355" class="flow-line" />
-          <path d="M 170 355 Q 120 355, 120 305" class="flow-line" />
-          <path d="M 120 145 Q 120 95, 170 95" class="flow-line" />
+          <path d="M 280 95 Q 330 95, 330 145" className="flow-line" />
+          <path d="M 330 305 Q 330 355, 280 355" className="flow-line" />
+          <path d="M 170 355 Q 120 355, 120 305" className="flow-line" />
+          <path d="M 120 145 Q 120 95, 170 95" className="flow-line" />
         </svg>
       </div>
     </div>

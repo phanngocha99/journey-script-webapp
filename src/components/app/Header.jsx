@@ -8,7 +8,9 @@ export default function Header() {
     <div className="header">
       <img src={Logo} />
       <Navbar />
-      <Button classValue={"btn-luxury"} label={"Log in"} />
+      <div className="btn-header">
+        <Button classValue={"btn-luxury"} label={"Log in"} />
+      </div>
     </div>
   );
 }

@@ -1,0 +1,31 @@
+.animate-title {
+    font-size: 36px;
+    line-height: 1.05;
+    letter-spacing: 2px;
+    color: #6a3418;
+    margin-top: 50px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    transform-origin: center;
+    font-weight: 700;
+}
+
+.animate-title .char {
+    display: inline-block;
+    opacity: 0;
+    transform: translateY(20px);
+    filter: blur(4px);
+    transition: opacity 0.5s ease, transform 0.5s ease, filter 0.5s ease;
+    transition-delay: calc(var(--char-index) * 0.03s);
+}
+
+.animate-title .word {
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.animate-title.is-visible .char {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+}

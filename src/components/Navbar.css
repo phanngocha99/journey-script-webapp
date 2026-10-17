@@ -1,21 +1,23 @@
 /* NAVBAR */
 
 .navbar {
-    width: 100%;
+    /* width header = width (img + btn-header + navbar) */
+    width: 80%;
     display: flex;
     justify-content: flex-end;
     align-items: center;
-    padding: 2px;
     box-sizing: border-box;
+    margin: 0;
+
 
     /* Nav Links List */
     .nav-links {
         display: flex;
         align-items: center;
-        gap: 2px;
         list-style: none;
-        margin: 0;
         padding: 0;
+        justify-content: space-between;
+        gap: 12px;
     }
 
     /* Base Nav Items & Links */
@@ -29,15 +31,14 @@
         color: #ffffff;
         text-decoration: none;
         font-weight: bold;
-        font-size: 16px;
+        font-size: 14px;
         cursor: pointer;
         display: flex;
         align-items: center;
-        gap: 2px;
+        gap: 5px;
         transition: opacity 0.2s ease;
         position: relative;
         text-transform: capitalize;
-        padding: 4px;
 
         /* Create line bottom by pseudo-element */
         &::after {
@@ -69,7 +70,6 @@
         width: 1px;
         height: 16px;
         background-color: rgba(255, 255, 255, 0.4);
-        margin: 4px;
     }
 
     /* Icons Styling */
