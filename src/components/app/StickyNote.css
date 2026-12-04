@@ -110,6 +110,54 @@
     }
 }
 
+@media (max-width: 1024px) {
+    .sticky-note {
+        width: min(100%, 340px);
+        height: auto;
+        aspect-ratio: 1;
+        padding: 28px 20px 20px;
+
+        .note-title {
+            font-size: 1.2rem;
+        }
+
+        .note-content {
+            height: calc(100% - 34px);
+
+            .icon-prepare {
+                top: 20%;
+                left: -4%;
+            }
+
+            .icon-wishlist {
+                top: 20%;
+                right: -4%;
+            }
+
+            .icon-badge {
+                right: 17%;
+            }
+
+            .icon-explore {
+                top: 60%;
+                right: 16%;
+            }
+
+            svg {
+                width: 100%;
+                height: auto;
+                left: -4%;
+            }
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .sticky-note {
+        transform: none;
+    }
+}
+
 @keyframes flow {
     to {
         stroke-dashoffset: -40;

@@ -72,7 +72,7 @@ function App() {
           <div className="hero-content-text-container">
             <div className="hero-content-text">
               <h1 className="hero-title hero-content-animate-on-load-down">
-                SCRIPT YOUR WAY <br /> AROUND THE WORLD
+                SCRIPT YOUR JOURNEYS <br /> AROUND THE WORLD
               </h1>
               <p className="hero-subtitle hero-content-animate-on-load-left">
                 YOUR NEXT ADVENTURE STARTS HERE
@@ -289,12 +289,6 @@ function App() {
               />
             </div>
           </div>
-
-          {/* <div className="section-icon-animate-on-load-right">
-            <div className="icon-section">
-              <DotLottieReact src={IconExplore} loop autoplay />
-            </div>
-          </div> */}
         </div>
 
         <div className="explore-content-shape-container">
@@ -388,34 +382,20 @@ function App() {
         <div className="get-in-touch-container">
           <div className="support-info-column">
             <div className="support-card-highlight">
-              <div className="support-badge">
-                <Activity size={16} className="pulse-icon" />
-                <span>24/7 System Health & Support</span>
-              </div>
-
               <h2>Get in touch</h2>
-
               <p>
                 If you encounter any issue while using our website, please click
                 below to report an incident and our team will assist you
-                promptly[cite: 2]. You can track the response and stay connected
-                with our support team from here![cite: 2]
+                promptly. You can track the response and stay connected with our
+                support team from here!
               </p>
 
               <div className="service-pulse-action">
-                <a
-                  href="#service-pulse"
-                  className="service-pulse-btn"
-                  role="button"
-                  tabIndex={0}
-                >
-                  <ShieldCheck size={20} />
-                  <span>Launch ServicePulse</span>
-                  <ArrowRight size={18} className="arrow-icon" />
-                </a>
-                <span className="btn-hint">
-                  ⚡ Average response time: &lt; 15 mins
-                </span>
+                <Button
+                  classValue={"btn-primary"}
+                  label={"Launch ServicePulse"}
+                  icon={<ArrowRight />}
+                ></Button>
               </div>
             </div>
           </div>
@@ -446,10 +426,11 @@ function App() {
                     required
                   />
                 </div>
-
-                <button type="submit" className="submit-btn" role="button">
-                  Submit
-                </button>
+                <Button
+                  classValue={"btn-primary"}
+                  label={"Submit"}
+                  icon={<ArrowRight />}
+                ></Button>
               </form>
             </div>
           </div>
